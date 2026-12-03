@@ -173,17 +173,6 @@ A single-file, zero-build portfolio. Every project is listed with its real statu
 </tr>
 </table>
 
-**More builds**
-
-| Repository | What it does | Built with |
-| :--- | :--- | :--- |
-| [Ikwuje-CLI-Chatbot](https://github.com/emmanuelikwuje84-oss/Ikwuje-CLI-Chatbot) | Terminal AI chatbot that saves and reloads conversations as JSON, with handling for network, rate-limit and key errors | Python, Gemini API, pytest |
-| [MYSTERY-ISLAND](https://github.com/emmanuelikwuje84-oss/MYSTERY-ISLAND) | Terminal adventure game with game rules separated from the runner and a test suite over the rules | Python, pytest |
-| [school_mangement_system](https://github.com/emmanuelikwuje84-oss/school_mangement_system) | Student registration and result checker with score validation, automatic grading and a class summary | Python |
-| [ticket-creator](https://github.com/emmanuelikwuje84-oss/ticket-creator) | Command-line ticket tool that persists records to a JSON file | Python |
-| [Todo-Chatbot](https://github.com/emmanuelikwuje84-oss/Todo-Chatbot) | Task chatbot that parses commands and updates an in-memory list | Python |
-| [simple_calculator](https://github.com/emmanuelikwuje84-oss/simple_calculator) | Continuous command-line calculator with a divide-by-zero guard | Python |
-
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## Engineering Focus
