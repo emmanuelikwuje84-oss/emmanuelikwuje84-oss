@@ -43,7 +43,6 @@ I work mainly in Python and TypeScript, with FastAPI and Express for services, P
 ![JavaScript](https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=6EA8FF)
 ![HTML5](https://img.shields.io/badge/HTML5-0B1220?style=for-the-badge&logo=html5&logoColor=6EA8FF)
 ![CSS3](https://img.shields.io/badge/CSS3-0B1220?style=for-the-badge&logo=css3&logoColor=6EA8FF)
-![Kotlin](https://img.shields.io/badge/Kotlin-0B1220?style=for-the-badge&logo=kotlin&logoColor=6EA8FF)
 
 **AI and AI Application Development**
 
@@ -232,10 +231,10 @@ I'm open to AI engineering and backend work, and to collaborating on products wh
 
 <div align="center">
 
-<a href="mailto:emmanuelikwuje84@gmail.com"><img src="https://img.shields.io/badge/Email-0B1220?style=for-the-badge&logo=gmail&logoColor=6EA8FF" alt="Email"></a>
-<a href="https://wa.me/2349122147173"><img src="https://img.shields.io/badge/WhatsApp-0B1220?style=for-the-badge&logo=whatsapp&logoColor=6EA8FF" alt="WhatsApp"></a>
-<a href="https://emmanuel-ikwuje-portfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=googlechrome&logoColor=6EA8FF" alt="Portfolio"></a>
-<a href="https://github.com/emmanuelikwuje84-oss"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=6EA8FF" alt="GitHub"></a>
+<p><a href="mailto:emmanuelikwuje84@gmail.com"><img src="https://img.shields.io/badge/Email-0B1220?style=for-the-badge&logo=gmail&logoColor=6EA8FF" alt="Email"></a></p>
+<p><a href="https://wa.me/2349122147173"><img src="https://img.shields.io/badge/WhatsApp-0B1220?style=for-the-badge&logo=whatsapp&logoColor=6EA8FF" alt="WhatsApp"></a></p>
+<p><a href="https://emmanuel-ikwuje-portfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=googlechrome&logoColor=6EA8FF" alt="Portfolio"></a></p>
+<p><a href="https://github.com/emmanuelikwuje84-oss"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=6EA8FF" alt="GitHub"></a></p>
 
 <br>
 
