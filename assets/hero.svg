@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-label="Emmanuel Ikwuje — Aspiring AI Engineer. Building backends I can explain, test and trust.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05080F"/>
+      <stop offset="55%" stop-color="#070D18"/>
+      <stop offset="100%" stop-color="#0A1020"/>
+    </linearGradient>
+
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(1100 30) scale(680 560)">
+      <stop offset="0%" stop-color="#2E6BFF" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#1E4BC8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0A1020" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowPurple" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(1440 520) scale(540 480)">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.40"/>
+      <stop offset="60%" stop-color="#5B21B6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0A1020" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="vignette" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(800 260) scale(940 520)">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#8FB6FF" stroke-width="1" stroke-opacity="0.7"/>
+    </pattern>
+
+    <linearGradient id="nameGrad" x1="112" y1="180" x2="820" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#C2D6F2"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="112" y1="0" x2="272" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="55%" stop-color="#5B8CFF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+
+    <linearGradient id="ring" x1="1180" y1="110" x2="1480" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A9BFF" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#3B6FE0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <linearGradient id="monoGrad" x1="1230" y1="180" x2="1440" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCE9FF"/>
+      <stop offset="45%" stop-color="#8FC0FF"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+
+    <linearGradient id="panel" x1="1180" y1="110" x2="1480" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#101A2C" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0A1120" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="520" fill="url(#bg)"/>
+  <rect width="1600" height="520" fill="url(#grid)" opacity="0.055"/>
+  <rect width="1600" height="520" fill="url(#vignette)"/>
+  <rect width="1600" height="520" fill="url(#glowBlue)"/>
+  <rect width="1600" height="520" fill="url(#glowPurple)"/>
+
+  <!-- hairline frame -->
+  <rect x="0.5" y="0.5" width="1599" height="519" fill="none" stroke="#7FA8FF" stroke-opacity="0.10"/>
+
+  <!-- identity block -->
+  <text x="112" y="148" font-family="JetBrains Mono, monospace" font-size="24" letter-spacing="7"
+        fill="#6E9AD8" font-weight="500">AI ENGINEERING / BACKEND / SYSTEMS</text>
+
+  <text x="108" y="268" font-family="Inter Display, Inter, sans-serif" font-size="96" font-weight="700"
+        letter-spacing="-2.5" fill="url(#nameGrad)">Emmanuel Ikwuje</text>
+
+  <rect x="112" y="306" width="160" height="4" rx="2" fill="url(#accent)"/>
+
+  <text x="112" y="372" font-family="Inter, sans-serif" font-size="38" font-weight="600"
+        fill="#B9CBE2" letter-spacing="-0.4">Aspiring AI Engineer</text>
+
+  <text x="112" y="420" font-family="JetBrains Mono, monospace" font-size="26" font-weight="400"
+        fill="#93A7C0">Building backends I can explain, test and trust.</text>
+
+  <text x="112" y="472" font-family="JetBrains Mono, monospace" font-size="22" font-weight="400"
+        fill="#6E829C">github.com/emmanuelikwuje84-oss</text>
+
+  <!-- monogram panel -->
+  <rect x="1194" y="126" width="272" height="272" rx="64" fill="#3B82F6" opacity="0.30" filter="url(#soft)"/>
+  <rect x="1180" y="110" width="300" height="300" rx="72" fill="url(#panel)"/>
+  <rect x="1180" y="110" width="300" height="300" rx="72" fill="none" stroke="url(#ring)" stroke-width="2"/>
+  <text x="1330" y="308" text-anchor="middle" font-family="Inter, sans-serif" font-size="132" font-weight="800"
+        letter-spacing="-5" fill="url(#monoGrad)">EI</text>
+</svg>
