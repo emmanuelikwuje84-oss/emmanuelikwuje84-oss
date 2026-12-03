@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Emmanuel Ikwuje portfolio monogram">
+  <rect width="120" height="120" rx="28" fill="#0E1A24"/>
+  <rect x="0.75" y="0.75" width="118.5" height="118.5" rx="27.25" fill="none" stroke="#4FD1B5" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="60" y="80" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="800"
+        letter-spacing="-1.5" fill="#FFFFFF">EI</text>
+</svg>
