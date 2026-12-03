@@ -44,6 +44,9 @@ A full-stack simulated Nigerian digital banking prototype, built with a Python A
 
 **Deployment:** [Frontend](https://bravebank-frontend.onrender.com) · [Backend API](https://brave-bank.onrender.com)
 
+### [Exclusive AI](https://github.com/emmanuelikwuje84-oss/Exclusive--AI)
+An in-development developer studio project focused on bringing a VS Code-based coding environment into an integrated workspace for software development.
+
 ### [The AI Forge](https://github.com/emmanuelikwuje84-oss/THE-AI-FORGE)
 A structured AI engineering workspace with a learning curriculum and progress dashboard, built to organise technical study and track development.
 
