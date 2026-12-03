@@ -1,122 +1,122 @@
 <!--
   GitHub Profile README
-  Owner: Emmanuel Ikwuje (github.com/emmanuelikwuje84-oss)
+  Owner: Ikwuje Emmanuel (github.com/emmanuelikwuje84-oss)
+
   Every technology, project and link below is taken from the public repositories
-  and deployed services in this account. Statistics are generated from live data,
-  never typed by hand. Images live in assets/ ; hero.svg and the project mark SVGs
-  are the editable sources for the PNG files used in the page.
+  and deployed services in this account. Statistics are generated from live data.
+  Images live in assets/: hero.png is rendered from hero.svg, divider.svg is the
+  section rule, and each project mark has an editable SVG source.
 -->
 
 <div align="center">
 
-<img src="assets/hero.png" width="100%" alt="Emmanuel Ikwuje, aspiring AI engineer. Building backends I can explain, test and trust.">
+<img src="assets/hero.png" width="100%" alt="Ikwuje Emmanuel: AI Engineer, Python Developer, Backend Engineer. I build AI-powered applications end to end.">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=4C8DFF&center=true&vCenter=true&width=920&height=44&lines=Python+%C2%B7+TypeScript+%C2%B7+FastAPI+%C2%B7+PostgreSQL;Learning+LLM+engineering+and+system+design;Building+BraveBank+and+Exclusive+AI" alt="Animated line cycling through: Python, TypeScript, FastAPI, PostgreSQL; learning LLM engineering and system design; building BraveBank and Exclusive AI">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=3B82F6&center=true&vCenter=true&width=780&height=56&lines=AI+Engineer;AI+Application+Builder;Software+Developer;Backend+Engineer" alt="Rotating professional titles: AI Engineer, AI Application Builder, Software Developer, Backend Engineer">
 
 <p>
-  <a href="https://emmanuel-ikwuje-portfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-Live-0B1220?style=flat-square&logo=googlechrome&logoColor=8FC0FF" alt="Open the live portfolio"></a>
-  <a href="mailto:emmanuelikwuje84@gmail.com"><img src="https://img.shields.io/badge/Email-emmanuelikwuje84%40gmail.com-0B1220?style=flat-square&logo=gmail&logoColor=8FC0FF" alt="Email Emmanuel Ikwuje"></a>
-  <a href="https://github.com/emmanuelikwuje84-oss"><img src="https://img.shields.io/badge/GitHub-emmanuelikwuje84--oss-0B1220?style=flat-square&logo=github&logoColor=8FC0FF" alt="GitHub profile"></a>
+  <a href="https://github.com/emmanuelikwuje84-oss"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=6EA8FF" alt="GitHub profile"></a>
+  <a href="https://emmanuel-ikwuje-portfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=googlechrome&logoColor=6EA8FF" alt="Live portfolio"></a>
+  <a href="mailto:emmanuelikwuje84@gmail.com"><img src="https://img.shields.io/badge/Email-0B1220?style=for-the-badge&logo=gmail&logoColor=6EA8FF" alt="Email Ikwuje Emmanuel"></a>
 </p>
 
 </div>
 
-I'm an early-career software engineer working toward **AI engineering**. I build in Python and TypeScript on APIs, databases and application logic, and I finish projects rather than stopping at tutorials.
+<img src="assets/divider.svg" width="100%" alt="">
 
----
+## About Me
 
-## 01 / About
+I build AI-powered applications end to end: the model layer, the API around it, the database underneath, and the interface people actually use.
 
-I started with Python fundamentals in July 2026 and have spent the months since building software that runs: command-line programs, a full-stack banking prototype with a PostgreSQL ledger, and an AI platform in TypeScript. I don't have professional engineering experience yet, and nothing here pretends otherwise. What I can show is a record of finished work and the ability to explain how each part of it works.
+Most of my work starts with a question about how something should behave, then becomes a data model, a service and a screen. I care about the parts that are expensive to fix later: how money is stored, how a session is proven, how a schema migrates, and how an AI answer stays tied to the data it was given. I enjoy reading a system until I can explain it, then rebuilding it better.
 
-My direction is AI engineering, reached through software engineering. Backend services, data modelling, authentication, deployment: the parts of a system that have to be correct before anything intelligent can sit on top of it.
+I work mainly in Python and TypeScript, with FastAPI and Express for services, PostgreSQL for storage, and React or plain HTML, CSS and JavaScript on the front end. Everything I publish is deployed or runnable, and every project below is one I designed and built.
 
-**How I work**
+<img src="assets/divider.svg" width="100%" alt="">
 
-- Write down what has to be true before writing code.
-- Design the data model and the boundaries first, then the features.
-- Keep modules small enough to read again in six months.
-- Treat security as part of the design: hashed secrets, validated input, constrained data, tested risk paths.
+## Technical Skills
 
-## 02 / Stack
+**Programming Languages**
 
-Only technologies that appear in the repositories below.
+![Python](https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=6EA8FF)
+![TypeScript](https://img.shields.io/badge/TypeScript-0B1220?style=for-the-badge&logo=typescript&logoColor=6EA8FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=6EA8FF)
+![HTML5](https://img.shields.io/badge/HTML5-0B1220?style=for-the-badge&logo=html5&logoColor=6EA8FF)
+![CSS3](https://img.shields.io/badge/CSS3-0B1220?style=for-the-badge&logo=css3&logoColor=6EA8FF)
+![Kotlin](https://img.shields.io/badge/Kotlin-0B1220?style=for-the-badge&logo=kotlin&logoColor=6EA8FF)
 
-<table>
-<tr>
-<td valign="top" width="50%">
+**AI and AI Application Development**
 
-**Languages**
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-0B1220?style=for-the-badge&logo=googlegemini&logoColor=6EA8FF)
+![Google GenAI SDK](https://img.shields.io/badge/Google_GenAI_SDK-0B1220?style=for-the-badge&logo=google&logoColor=6EA8FF)
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-0B1220?style=for-the-badge&logo=openai&logoColor=6EA8FF)
+![AI Chat Applications](https://img.shields.io/badge/AI_Chat_Applications-0B1220?style=for-the-badge&logo=chatbot&logoColor=6EA8FF)
+![Agent Skills](https://img.shields.io/badge/Agent_Skills-0B1220?style=for-the-badge&logo=anthropic&logoColor=6EA8FF)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+**Backend Development**
 
-**Backend**
+![FastAPI](https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge&logo=fastapi&logoColor=6EA8FF)
+![Express](https://img.shields.io/badge/Express-0B1220?style=for-the-badge&logo=express&logoColor=6EA8FF)
+![Node.js](https://img.shields.io/badge/Node.js-0B1220?style=for-the-badge&logo=nodedotjs&logoColor=6EA8FF)
+![Pydantic](https://img.shields.io/badge/Pydantic-0B1220?style=for-the-badge&logo=pydantic&logoColor=6EA8FF)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-0B1220?style=for-the-badge&logo=sqlalchemy&logoColor=6EA8FF)
+![Alembic](https://img.shields.io/badge/Alembic-0B1220?style=for-the-badge&logo=alembic&logoColor=6EA8FF)
+![JWT](https://img.shields.io/badge/JWT_Auth-0B1220?style=for-the-badge&logo=jsonwebtokens&logoColor=6EA8FF)
+![Argon2](https://img.shields.io/badge/Argon2-0B1220?style=for-the-badge)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0B1220?style=for-the-badge)
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![Alembic](https://img.shields.io/badge/Alembic-1B2A45?style=flat-square&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+**Databases**
 
-**Data**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=6EA8FF)
+![Neon](https://img.shields.io/badge/Neon-0B1220?style=for-the-badge&logo=neon&logoColor=6EA8FF)
+![SQL](https://img.shields.io/badge/SQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=6EA8FF)
+![Schema Design](https://img.shields.io/badge/Schema_Design-0B1220?style=for-the-badge)
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Neon](https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black)
+**Frontend Development**
 
-</td>
-<td valign="top" width="50%">
+![React](https://img.shields.io/badge/React-0B1220?style=for-the-badge&logo=react&logoColor=6EA8FF)
+![Vite](https://img.shields.io/badge/Vite-0B1220?style=for-the-badge&logo=vite&logoColor=6EA8FF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B1220?style=for-the-badge&logo=tailwindcss&logoColor=6EA8FF)
+![Vanilla JS](https://img.shields.io/badge/Vanilla_JS-0B1220?style=for-the-badge&logo=javascript&logoColor=6EA8FF)
 
-**Frontend**
+**Developer Tools**
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Git](https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=6EA8FF)
+![GitHub](https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=6EA8FF)
+![Docker](https://img.shields.io/badge/Docker-0B1220?style=for-the-badge&logo=docker&logoColor=6EA8FF)
+![pytest](https://img.shields.io/badge/pytest-0B1220?style=for-the-badge&logo=pytest&logoColor=6EA8FF)
+![Vitest](https://img.shields.io/badge/Vitest-0B1220?style=for-the-badge&logo=vitest&logoColor=6EA8FF)
+![Bun](https://img.shields.io/badge/Bun-0B1220?style=for-the-badge&logo=bun&logoColor=6EA8FF)
+![Monaco Editor](https://img.shields.io/badge/Monaco_Editor-0B1220?style=for-the-badge)
 
-**AI**
+**Cloud and Deployment**
 
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Render](https://img.shields.io/badge/Render-0B1220?style=for-the-badge&logo=render&logoColor=6EA8FF)
+![Neon Postgres](https://img.shields.io/badge/Neon_Postgres-0B1220?style=for-the-badge&logo=neon&logoColor=6EA8FF)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-0B1220?style=for-the-badge&logo=docker&logoColor=6EA8FF)
 
-**Tools and testing**
+<img src="assets/divider.svg" width="100%" alt="">
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white)
-
-**Deployment**
-
-![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white)
-
-</td>
-</tr>
-</table>
-
-## 03 / Selected Work
+## Featured Projects
 
 <table>
 <tr>
 <td width="84" align="center" valign="middle"><img src="assets/bravebank.png" width="72" height="72" alt="BraveBank logo"></td>
 <td valign="top">
 
-**BraveBank** · <sub>DEPLOYED PROTOTYPE</sub>
+**BraveBank** · <sub>LIVE PROTOTYPE</sub>
 
-A simulated Nigerian digital banking application: accounts, transfers, savings, virtual cards and bill payments. Every balance change is written as a double-entry ledger row with the amount before and after, money is stored as `NUMERIC(18,2)` and handled with `Decimal` instead of floats, and transfers carry idempotency keys. It is a prototype; no real money moves.
+A Nigerian digital banking application: accounts, transfers, savings, virtual cards and bill payments. Every balance change is written as a double-entry ledger row with the amount before and after, money is stored as `NUMERIC(18,2)` and handled with `Decimal` rather than floats, and transfers carry idempotency keys. Passwords and PINs are hashed with Argon2, sessions use HttpOnly cookies with CSRF protection, and Alembic manages an 18-table schema. It is a simulation; no real money moves.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![Alembic](https://img.shields.io/badge/Alembic-1B2A45?style=flat-square&logoColor=white)
-![Argon2](https://img.shields.io/badge/Argon2-2C3E50?style=flat-square&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=6EA8FF)
+![FastAPI](https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge&logo=fastapi&logoColor=6EA8FF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=6EA8FF)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-0B1220?style=for-the-badge&logo=sqlalchemy&logoColor=6EA8FF)
+![Alembic](https://img.shields.io/badge/Alembic-0B1220?style=for-the-badge&logo=alembic&logoColor=6EA8FF)
 
-[Live prototype](https://bravebank-frontend.onrender.com) · [API health](https://brave-bank.onrender.com/api/health) · [Source](https://github.com/emmanuelikwuje84-oss/BRAVE-BANK)
+<a href="https://bravebank-frontend.onrender.com"><img src="https://img.shields.io/badge/Live_App-6EA8FF?style=for-the-badge&logo=render&logoColor=0B1220" alt="Open the live BraveBank app"></a>
+<a href="https://brave-bank.onrender.com/api/health"><img src="https://img.shields.io/badge/API_Status-0B1220?style=for-the-badge&logo=fastapi&logoColor=6EA8FF" alt="BraveBank API health check"></a>
+<a href="https://github.com/emmanuelikwuje84-oss/BRAVE-BANK"><img src="https://img.shields.io/badge/Repository-0B1220?style=for-the-badge&logo=github&logoColor=6EA8FF" alt="Open the BraveBank repository"></a>
 
 </td>
 </tr>
@@ -129,20 +129,30 @@ A simulated Nigerian digital banking application: accounts, transfers, savings, 
 
 **Exclusive AI** · <sub>IN DEVELOPMENT</sub>
 
-A unified AI platform with a local Android developer studio. Chat, documents, images, research and projects share one workspace, with an in-browser Monaco editor and a Termux bridge for developing on the device itself. One TypeScript codebase across client and server, a Python service for the AI layer, and Docker Compose for a reproducible local setup. No public deployment yet.
+A unified AI platform with a local Android developer studio. Chat, documents, images, research and projects share one workspace, with an in-browser Monaco editor and a Termux bridge for building on the device itself. One TypeScript codebase across client and server, a FastAPI service behind a provider abstraction for the AI layer, PostgreSQL storage, and Docker Compose for a reproducible local setup.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0B1220?style=for-the-badge&logo=typescript&logoColor=6EA8FF)
+![React](https://img.shields.io/badge/React-0B1220?style=for-the-badge&logo=react&logoColor=6EA8FF)
+![Vite](https://img.shields.io/badge/Vite-0B1220?style=for-the-badge&logo=vite&logoColor=6EA8FF)
+![Express](https://img.shields.io/badge/Express-0B1220?style=for-the-badge&logo=express&logoColor=6EA8FF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=6EA8FF)
+![Docker](https://img.shields.io/badge/Docker-0B1220?style=for-the-badge&logo=docker&logoColor=6EA8FF)
 
-[Source](https://github.com/emmanuelikwuje84-oss/Exclusive--AI)
+<a href="https://github.com/emmanuelikwuje84-oss/Exclusive--AI"><img src="https://img.shields.io/badge/Repository-0B1220?style=for-the-badge&logo=github&logoColor=6EA8FF" alt="Open the Exclusive AI repository"></a>
 
 </td>
 </tr>
 </table>
+
+**The AI Forge** · <sub>ENGINEERING WORKSPACE</sub>
+
+The system behind my AI engineering work: a 20-phase curriculum, a sequential roadmap with completion gates, an attributed lesson index, and a progress journal that records only work actually finished. Planned topics are never counted as completed ones.
+
+![Markdown](https://img.shields.io/badge/Markdown-0B1220?style=for-the-badge&logo=markdown&logoColor=6EA8FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=6EA8FF)
+![Agent Skills](https://img.shields.io/badge/Agent_Skills-0B1220?style=for-the-badge&logo=anthropic&logoColor=6EA8FF)
+
+<a href="https://github.com/emmanuelikwuje84-oss/THE-AI-FORGE"><img src="https://img.shields.io/badge/Repository-0B1220?style=for-the-badge&logo=github&logoColor=6EA8FF" alt="Open The AI Forge repository"></a>
 
 <table>
 <tr>
@@ -151,60 +161,53 @@ A unified AI platform with a local Android developer studio. Chat, documents, im
 
 **Portfolio** · <sub>LIVE</sub>
 
-A single-file, zero-build portfolio. It lists each project with its real status instead of inflating the list, keeps all personal details in one configuration object, and ships with light and dark themes, a skip link, visible focus, keyboard-operable navigation and reduced-motion support. No framework, no dependencies, nothing to break at build time.
+A single-file, zero-build portfolio. Every project is listed with its real status instead of an inflated one, all personal details live in a single configuration object, and the page ships with light and dark themes, a skip link, visible focus, keyboard-operable navigation and reduced-motion support. No framework, no dependencies, nothing to break at build time.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-0B1220?style=for-the-badge&logo=html5&logoColor=6EA8FF)
+![CSS3](https://img.shields.io/badge/CSS3-0B1220?style=for-the-badge&logo=css3&logoColor=6EA8FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=6EA8FF)
 
-[Live site](https://emmanuel-ikwuje-portfolio.onrender.com) · [Source](https://github.com/emmanuelikwuje84-oss/portfolio_website)
+<a href="https://emmanuel-ikwuje-portfolio.onrender.com"><img src="https://img.shields.io/badge/Live_Site-6EA8FF?style=for-the-badge&logo=render&logoColor=0B1220" alt="Open the live portfolio"></a>
+<a href="https://github.com/emmanuelikwuje84-oss/portfolio_website"><img src="https://img.shields.io/badge/Repository-0B1220?style=for-the-badge&logo=github&logoColor=6EA8FF" alt="Open the portfolio repository"></a>
 
 </td>
 </tr>
 </table>
 
-### The study workspace
-
-**The AI Forge** · <sub>ACTIVE WORKSPACE</sub>
-
-The system behind my AI engineering path: a 20-phase curriculum, a sequential roadmap with completion gates, an attributed lesson index, and a progress journal that records only work actually finished. Planned topics are never counted as completed ones.
-
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-[Source](https://github.com/emmanuelikwuje84-oss/THE-AI-FORGE)
-
-### Smaller builds
+**More builds**
 
 | Repository | What it does | Built with |
 | :--- | :--- | :--- |
-| [Ikwuje-CLI-Chatbot](https://github.com/emmanuelikwuje84-oss/Ikwuje-CLI-Chatbot) | Terminal chatbot that saves and reloads conversations as JSON, with friendly handling of network, rate-limit and key errors | Python, Gemini API, pytest |
+| [Ikwuje-CLI-Chatbot](https://github.com/emmanuelikwuje84-oss/Ikwuje-CLI-Chatbot) | Terminal AI chatbot that saves and reloads conversations as JSON, with handling for network, rate-limit and key errors | Python, Gemini API, pytest |
 | [MYSTERY-ISLAND](https://github.com/emmanuelikwuje84-oss/MYSTERY-ISLAND) | Terminal adventure game with game rules separated from the runner and a test suite over the rules | Python, pytest |
 | [school_mangement_system](https://github.com/emmanuelikwuje84-oss/school_mangement_system) | Student registration and result checker with score validation, automatic grading and a class summary | Python |
 | [ticket-creator](https://github.com/emmanuelikwuje84-oss/ticket-creator) | Command-line ticket tool that persists records to a JSON file | Python |
 | [Todo-Chatbot](https://github.com/emmanuelikwuje84-oss/Todo-Chatbot) | Task chatbot that parses commands and updates an in-memory list | Python |
 | [simple_calculator](https://github.com/emmanuelikwuje84-oss/simple_calculator) | Continuous command-line calculator with a divide-by-zero guard | Python |
 
-## 04 / Learning Path
+<img src="assets/divider.svg" width="100%" alt="">
 
-Kept separate on purpose: the first list is what I have used in working code, the second is what I am studying now.
+## Engineering Focus
 
-### Applied in shipped work
+**AI Engineering** : model-backed features, provider abstraction, and the plumbing that keeps AI output tied to real data.
 
-- Backend services and REST endpoints in FastAPI and Express
-- Relational schema design, migrations and transactional thinking in PostgreSQL
-- Password and PIN hashing, JWT sessions, OTP flows and rate limiting
-- Component frontends in React and TypeScript, and plain HTML, CSS and JavaScript
-- Testing risky logic with pytest, and deploying services to Render with a managed database
+**AI Application Development** : chat workspaces, document and image handling, and local tooling that runs on the device it is built on.
 
-### Studying now
+**Python Development** : services, command-line tools and test suites, written to be read again later.
 
-- **AI engineering foundations**: the setup, tooling and math foundations phases of a 20-phase curriculum
-- **Machine learning fundamentals** and where classic models still fit
-- **LLM engineering**: prompting, retrieval and evaluation of AI-powered applications
-- **System design at scale**, so the systems I build next are designed rather than assembled
+**Backend Engineering** : FastAPI and Express services, authentication, validation and the boundaries between layers.
 
-## 05 / Activity
+**Database Engineering** : schema design, migrations and ledger-style records where every balance change is traceable.
+
+**Software Development** : complete applications, from data model through deployment, rather than isolated demos.
+
+**API Integration** : third-party model providers, health endpoints and clients that fail predictably.
+
+**System Design** : designing a system before assembling it, and knowing which parts must be correct first.
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## GitHub Statistics
 
 <div align="center">
 
@@ -219,21 +222,23 @@ Kept separate on purpose: the first list is what I have used in working code, th
 
 </div>
 
-<sub>Generated from my public repositories by github-profile-summary-cards and github-readme-streak-stats, so these numbers move on their own. Nothing here is typed by hand.</sub>
+<sub>Generated from my public repositories by github-profile-summary-cards and github-readme-streak-stats, so the numbers update themselves. Nothing here is typed by hand.</sub>
 
-## 06 / Contact
+<img src="assets/divider.svg" width="100%" alt="">
 
-I'm looking for internships, entry-level backend roles and collaborations where I can contribute real work and learn from engineers with more experience.
+## Connect With Me
+
+I'm open to AI engineering and backend work, and to collaborating on products where correctness matters.
 
 <div align="center">
 
-<a href="mailto:emmanuelikwuje84@gmail.com"><img src="https://img.shields.io/badge/Email-0B1220?style=for-the-badge&logo=gmail&logoColor=8FC0FF" alt="Email"></a>
-<a href="https://wa.me/2349122147173"><img src="https://img.shields.io/badge/WhatsApp-0B1220?style=for-the-badge&logo=whatsapp&logoColor=8FC0FF" alt="WhatsApp"></a>
-<a href="https://emmanuel-ikwuje-portfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=googlechrome&logoColor=8FC0FF" alt="Portfolio"></a>
-<a href="https://github.com/emmanuelikwuje84-oss"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=8FC0FF" alt="GitHub"></a>
+<a href="mailto:emmanuelikwuje84@gmail.com"><img src="https://img.shields.io/badge/Email-0B1220?style=for-the-badge&logo=gmail&logoColor=6EA8FF" alt="Email"></a>
+<a href="https://wa.me/2349122147173"><img src="https://img.shields.io/badge/WhatsApp-0B1220?style=for-the-badge&logo=whatsapp&logoColor=6EA8FF" alt="WhatsApp"></a>
+<a href="https://emmanuel-ikwuje-portfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=googlechrome&logoColor=6EA8FF" alt="Portfolio"></a>
+<a href="https://github.com/emmanuelikwuje84-oss"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=6EA8FF" alt="GitHub"></a>
 
 <br>
 
-<sub>Build the thing. Then be able to explain it.</sub>
+<sub>Design the system. Build the thing. Then be able to explain it.</sub>
 
 </div>
